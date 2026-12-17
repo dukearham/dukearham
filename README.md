@@ -1,6 +1,6 @@
 <!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=180&section=header&text=M.%20ARIFIN%20ILHAM&fontSize=45&fontColor=34d399&animation=twinkling&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20NETWORK%20ENGINEER%20%E2%80%A2%20HARDWARE%20TECH&descAlignY=65&descSize=13&descColor=d1fae5" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=180&section=header&text=Duke%20Arham&fontSize=45&fontColor=34d399&animation=twinkling&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20NETWORK%20ENGINEER%20%E2%80%A2%20HARDWARE%20TECH&descAlignY=65&descSize=13&descColor=d1fae5" width="100%" />
 </div>
 
 <!-- ==================== TYPING TERMINAL ==================== -->
@@ -42,25 +42,17 @@ Hardware: Laptop Repair & Micro-soldering
 
 <br/>
 
-<!-- ==================== GITHUB STATS (PUBLIK & STABIL) ==================== -->
+<!-- ==================== GITHUB STATS (SIMETRIS & TANPA BORDER) ==================== -->
 <div align="center">
-  <table border="0" cellspacing="0" cellpadding="0">
-    <tr>
-      <td>
-        <img height="170" src="https://github-readme-stats.vercel.app/api?username=dukearham&show_icons=true&bg_color=0d1117&title_color=10b981&icon_color=059669&text_color=d1d5db&border_color=064e3b" alt="GitHub Stats" />
-      </td>
-      <td>
-        <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dukearham&layout=compact&bg_color=0d1117&title_color=10b981&text_color=d1d5db&border_color=064e3b" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=dukearham&show_icons=true&hide_border=true&card_width=320&bg_color=0d1117&title_color=10b981&icon_color=059669&text_color=d1d5db" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dukearham&layout=compact&hide_border=true&card_width=320&bg_color=0d1117&title_color=10b981&text_color=d1d5db" alt="Top Languages" />
 </div>
 
 <br/>
 
-<!-- ==================== STREAK STATS ==================== -->
+<!-- ==================== STREAK STATS (TANPA BORDER) ==================== -->
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=dukearham&background=0d1117&border=064e3b&stroke=065f46&ring=10b981&fire=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=10b981&sideLabels=10b981&dates=6ee7b7" alt="GitHub Streak" width="65%" />
+  <img width="75%" src="https://streak-stats.demolab.com/?user=dukearham&hide_border=true&background=0d1117&stroke=065f46&ring=10b981&fire=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=10b981&sideLabels=10b981&dates=6ee7b7" alt="GitHub Streak" />
 </div>
 
 <br/>
