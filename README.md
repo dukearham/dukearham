@@ -42,11 +42,11 @@ Hardware : Laptop Repair & Micro-soldering
 
 <!-- ==================== DASHBOARD STATS (FULL WIDTH & BESAR) ==================== -->
 <div align="center">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api?username=dukearham&show_icons=true&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=059669&text_color=d1d5db" alt="GitHub Stats" />
+  <img width="90%" src="https://github-readme-stats.vercel.app/api?username=dukearham&show_icons=true&hide_border=true&bg_color=00000000&title_color=10b981&icon_color=059669&text_color=d1d5db" alt="GitHub Stats" />
   <br/>
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dukearham&layout=compact&hide_border=true&bg_color=00000000&title_color=10b981&text_color=d1d5db" alt="Top Languages" />
+  <img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dukearham&layout=compact&hide_border=true&bg_color=00000000&title_color=10b981&text_color=d1d5db" alt="Top Languages" />
   <br/>
-  <img width="100%" src="https://streak-stats.demolab.com/?user=dukearham&hide_border=true&background=00000000&stroke=065f46&ring=10b981&fire=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=10b981&sideLabels=10b981&dates=6ee7b7" alt="GitHub Streak" />
+  <img width="90%" src="https://streak-stats.demolab.com/?user=dukearham&hide_border=true&background=00000000&stroke=065f46&ring=10b981&fire=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=10b981&sideLabels=10b981&dates=6ee7b7" alt="GitHub Streak" />
 </div>
 
 <br/>
