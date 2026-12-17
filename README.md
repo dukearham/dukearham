@@ -1,6 +1,6 @@
 <!-- 1. HEADER ANIMASI GELOMBANG (CAPSULE RENDER) -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hi%20there,%20I'm%20Arifin%20Ilham!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Tech%20Educator%20%7C%20Network%20Engineer%20%7C%20Full-Stack%20Dev&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hi%20there,%20I'm%20Duke%20Arham!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Tech%20Educator%20%7C%20Network%20Engineer%20%7C%20Full-Stack%20Dev&descAlignY=58&descSize=18" width="100%"/>
 </div>
 
 <!-- 2. TEKS MENGETIK OTOMATIS (TYPING SVG) -->
