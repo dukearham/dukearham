@@ -1,60 +1,71 @@
-<!-- 1. HEADER ANIMASI GELOMBANG (CAPSULE RENDER) -->
+<!-- ==================== HEADER ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hi%20there,%20I'm%20Duke%20Arham!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Tech%20Educator%20%7C%20Network%20Engineer%20%7C%20Full-Stack%20Dev&descAlignY=58&descSize=18" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:064e3b,100:10b981&height=180&section=header&text=M.%20ARIFIN%20ILHAM&fontSize=45&fontColor=34d399&animation=twinkling&fontAlignY=40&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20NETWORK%20ENGINEER%20%E2%80%A2%20HARDWARE%20TECH&descAlignY=65&descSize=13&descColor=d1fae5" width="100%" />
 </div>
 
-<!-- 2. TEKS MENGETIK OTOMATIS (TYPING SVG) -->
+<!-- ==================== TYPING TERMINAL ==================== -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&multiline=true&width=650&height=70&lines=Building+scalable+web+apps+%26+automation+tools+%F0%9F%9A%80;Network+Engineering+%7C+Linux+%7C+Hardware+Repair+%F0%9F%94%A7" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2500&pause=800&color=10B981&background=0D111700&center=true&vCenter=true&width=700&lines=%3E_+%24+whoami+%E2%86%92+Fullstack+Developer+%26+Educator;%3E_+%24+cat+skills.txt+%E2%86%92+TypeScript+%7C+Bun+%7C+Go+%7C+MikroTik;%3E_+%24+status+%E2%86%92+Building+tools+%26+fixing+hardware+%E2%9A%A1" alt="Typing SVG" />
 </div>
 
-<!-- 3. BADGES ANIMASI / STATISTIK KUNJUNGAN -->
+<br/>
+
+<!-- ==================== STATS BADGES (PUBLIK) ==================== -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=dukearham&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Focus-Fullstack%20%26%20Networking-00F7FF?style=for-the-badge&logo=linux&logoColor=white" alt="Focus" />
+  <img src="https://komarev.com/ghpvc/?username=dukearham&label=PROFILE+VIEWS&color=059669&style=flat-square&labelColor=0d1117" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/dukearham?label=FOLLOWERS&style=flat-square&color=059669&labelColor=0d1117" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/dukearham?label=TOTAL+STARS&style=flat-square&color=059669&labelColor=0d1117" alt="Stars" />
 </div>
 
----
+<br/>
 
-<!-- 4. BAGIAN ABOUT ME (DENGAN GIF CODING) -->
-<img align="right" alt="Coding Animation" width="320" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+<!-- ==================== SYSTEM INFO (NEOFETCH STYLE) ==================== -->
+```yaml
+arifin@linux-mint
+-----------------
+OS: Linux Mint Cinnamon
+Shell: bash / bun / go
+Editor: VSCodium
+Stack: TypeScript, React, Tailwind, Hono, SQLite
+Network: MikroTik RouterOS, VLAN, Dual-ISP Load Balance
+Hardware: Laptop Repair & Micro-soldering
+```
 
-### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25"> About Me
+<br/>
 
-- 🔭 **Currently working on:** Web apps, automation pipelines & network monitoring panels.
-- 🌱 **Exploring:** Modular monoliths, high-performance backends & local AI workflows.
-- 💻 **Daily Driver:** Linux Mint Cinnamon & terminal-first workflow.
-- ⚡ **Fun Fact:** I debug software *and* micro-solder hardware!
-
-<br clear="right"/>
-
----
-
-<!-- 5. TECH STACK (IKON DINAMIS) -->
+<!-- ==================== TECH STACK ==================== -->
 <div align="center">
-  <h3><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="25"> Tech Stack & Tools</h3>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2000&pause=1000&color=6EE7B7&center=true&vCenter=true&width=400&lines=---+%5B+TECH+STACK+%26+ARSENAL+%5D+---" alt="Tech Stack Header" />
   <br/>
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,bun,nodejs,go,react,vite,tailwind,sqlite,linux,git,github,vscode&perline=7" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,js,bun,nodejs,go,react,vite,tailwind,sqlite,linux,bash,git,github,vscode&theme=dark&perline=7" alt="Tech Stack Icons" />
 </div>
 
----
+<br/>
 
-<!-- 6. GITHUB STATS & STREAK (OTOMATIS BERGERAK/SYNC) -->
+<!-- ==================== GITHUB STATS (PUBLIK & STABIL) ==================== -->
 <div align="center">
-  <h3><img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="25"> GitHub Analytics</h3>
-  <br/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=dukearham&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dukearham&layout=compact&theme=tokyonight&hide_border=true"/>
-</div>
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dukearham&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <table border="0" cellspacing="0" cellpadding="0">
+    <tr>
+      <td>
+        <img height="170" src="https://github-readme-stats.vercel.app/api?username=dukearham&show_icons=true&bg_color=0d1117&title_color=10b981&icon_color=059669&text_color=d1d5db&border_color=064e3b" alt="GitHub Stats" />
+      </td>
+      <td>
+        <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dukearham&layout=compact&bg_color=0d1117&title_color=10b981&text_color=d1d5db&border_color=064e3b" alt="Top Languages" />
+      </td>
+    </tr>
+  </table>
 </div>
 
-<!-- 8. FOOTER ANIMASI GELOMBANG -->
+<br/>
+
+<!-- ==================== STREAK STATS ==================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
+  <img src="https://streak-stats.demolab.com/?user=dukearham&background=0d1117&border=064e3b&stroke=065f46&ring=10b981&fire=34d399&currStreakNum=ecfdf5&sideNums=ecfdf5&currStreakLabel=10b981&sideLabels=10b981&dates=6ee7b7" alt="GitHub Streak" width="65%" />
+</div>
+
+<br/>
+
+<!-- ==================== FOOTER ==================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:064e3b,100:0d1117&height=100&section=footer" width="100%" />
 </div>
