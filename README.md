@@ -50,7 +50,6 @@
   <img height="175em" src="https://github-readme-stats.vercel.app/api?username=dukearham&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true"/>
   <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dukearham&layout=compact&theme=tokyonight&hide_border=true"/>
 </div>
-
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=dukearham&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
